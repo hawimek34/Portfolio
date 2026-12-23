@@ -2,7 +2,7 @@
 
 I work on data analysis and data science projects. I'm **open to work**.
 
-**[View my portfolio](https://hawimek34.github.io/portfolio/)**
+**[View my portfolio](https://hawimek34.github.io/Portfolio/)**
 
 ## Main projects
 
