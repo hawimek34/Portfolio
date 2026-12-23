@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hawani Feyissa, data analyst</title>
+<meta property="og:title" content="Hawani Feyissa, data analyst">
+<meta property="og:description" content="I turn data into clear answers about sales, marketing, bookings and sport.">
+<style>
+:root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#241820;--soft:#6b5964;--line:#eed5e1;--main:#c2185b;--tint:#fde7f0}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141015;--card:#1e181f;--ink:#f6eef3;--soft:#b9a8b3;--line:#3b2f39;--main:#ff7ab6;--tint:#38202e}
+html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 system-ui,sans-serif}
+.wrap{max-width:72rem;margin:auto;padding:5rem 1.25rem}section{border-bottom:1px solid var(--line)}
+.mono,a.btn,.label,dl{font-family:ui-monospace,Consolas,monospace}
+h1{font-size:clamp(3rem,9vw,6rem);line-height:.95;letter-spacing:-.05em;margin:1rem 0 2rem}
+h2{font-size:2.2rem;letter-spacing:-.02em;margin:.5rem 0 2rem;line-height:1.15}h3{margin:.8rem 0 .3rem;line-height:1.25}
+p{color:var(--soft)}a{color:var(--main)}
+.cursor{color:var(--main);animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.label{font-size:.8rem;color:var(--main)}
+.hero{display:grid;gap:3rem;align-items:end;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+a.btn{display:inline-block;padding:.8rem 1.4rem;background:var(--main);color:var(--bg);font-weight:700;text-decoration:none}
+.term{border:1px solid var(--line);background:var(--card)}.term>div{padding:.6rem 1rem;border-bottom:1px solid var(--line);color:var(--soft)}
+dl{display:grid;grid-template-columns:6rem 1fr;gap:.7rem;padding:1rem;margin:0;font-size:.9rem}dt{color:var(--main)}dd{margin:0}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+article{border:1px solid var(--line);background:var(--card);padding:1.25rem;display:flex;flex-direction:column}
+article:hover,article:focus-within{border-color:var(--main)}article a{margin-top:auto}
+.btn.alt{background:none!important;color:var(--ink)!important;border:1px solid var(--line)}.links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem;overflow-wrap:anywhere}
+.art{display:flex;justify-content:center;padding:1.5rem;background:var(--tint)}
+.sticker{width:7rem;height:7rem;padding:.6rem;background:#fff;border-radius:1.4rem;box-shadow:0 4px 12px #0003;transform:rotate(-5deg)}
+article:nth-child(even) .sticker{transform:rotate(5deg)}
+#mode{position:absolute;top:1rem;right:1rem;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:.5rem .9rem;cursor:pointer}
+</style></head><body><button id="mode" type="button"></button>
+<script>
+const root=document.documentElement, btn=document.getElementById('mode');
+function setMode(m){root.dataset.theme=m;btn.textContent=m==='dark'?'Light mode':'Dark mode';}
+let saved;try{saved=localStorage.getItem('theme')}catch(e){}
+setMode(saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+btn.onclick=()=>{const m=root.dataset.theme==='dark'?'light':'dark';setMode(m);try{localStorage.setItem('theme',m)}catch(e){}};
+</script>
+<section><div class="wrap hero"><div>
+<p class="label">&#9632; Open to work</p>
+<h1>Hawani Feyissa<span class="cursor" aria-hidden="true">_</span></h1>
+<p>I turn data into clear answers about sales, marketing, bookings and sport.</p>
+<a class="btn" href="#work">View projects</a> <a class="btn alt" href="#contact">Get in touch</a></div>
+<div class="term"><div class="mono">~/hawani</div><dl>
+<dt>$ role</dt><dd>Data analyst / data science</dd>
+<dt>$ status</dt><dd>Open to work</dd>
+<dt>$ projects</dt><dd id="count"></dd>
+<dt>$ methods</dt><dd>Trends, retention, A/B holdout tests, classification</dd>
+<dt>$ tools</dt><dd>Python, pandas, Google Sheets, Chart.js, Gemini</dd></dl></div></div></section>
+<section id="work"><div class="wrap"><span class="label">01</span><h2>Main projects</h2><div class="grid" id="top"></div></div></section>
+<section><div class="wrap"><span class="label">02</span><h2>Other projects</h2><div class="grid" id="more"></div></div></section>
+<section id="contact"><div class="wrap"><span class="label">03 Contact</span><h2>Have data and a question? Let’s find the answer.</h2>
+<p>I’m open to work in data analysis and data science.</p>
+<a class="btn" href="mailto:hawimek34@gmail.com">Email me</a>
+<div class="links mono"><a href="mailto:hawimek34@gmail.com">hawimek34@gmail.com</a><a href="https://www.linkedin.com/in/hawani-feyissa" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/hawimek34" target="_blank" rel="noopener">GitHub</a></div></div></section>
+<script>
+const DATA = {"name": "Hawani Feyissa", "linkedin": "", "projects": [{"title": "Parcel & Pine sales trends", "summary": "I looked at sales from 2018 to 2024 to see what drives growth. In 2024 sales rose 2.5%, mainly from more active customers and slightly more orders per customer.", "skills": ["Trend analysis", "Demand equation", "Decile analysis"], "theme": "sales", "link": "files/sales-trend.pdf"}, {"title": "Parcel & Pine historical sales", "summary": "I summarized sales, orders and customers over several years. The top 30% of customers brought in about 84% of sales.", "skills": ["Customer segmentation", "KPI reporting"], "theme": "sales", "link": "files/historical-sales.pdf"}, {"title": "Parcel & Pine customer retention", "summary": "I followed customers from their first purchase to 49+ months, looking at retention, repeat orders, sales and customer value.", "skills": ["Retention analysis", "Cohort triangles", "AOV"], "theme": "other", "link": "files/triangle-report.pdf"}, {"title": "Does a print catalog increase sales?", "summary": "I compared customers who got a catalog with customers who did not. The $7.80 lift per customer was not statistically significant (p = 0.383), so I recommended stopping this mailing.", "skills": ["Holdout testing", "t-test", "Profit impact"], "theme": "marketing", "link": "files/catalog-test.pdf"}, {"title": "Which bookings will cancel?", "summary": "I compared five models on 36,285 bookings. Gradient boosting did best (ROC AUC 0.953), and the riskiest 30% of bookings held 79% of cancellations.", "skills": ["Classification", "Model comparison", "Gradient boosting"], "theme": "bookings", "link": "files/booking-cancellations.html"}, {"title": "NBA player performance", "summary": "I studied career length, aging and three-point shooting. League efficiency peaks around age 26, and the three-point attempt rate grew from 0.029 in 1980 to 0.416 in 2026.", "skills": ["Python", "pandas", "matplotlib", "Gemini API"], "theme": "basketball", "link": "files/nba-report.pdf"}, {"title": "120 years of Olympic history", "summary": "I explored medals and athletes from 1896 to 2016. Female participation rose from 0% to 45%, and 37 of 52 host editions did better than the host\u2019s usual average.", "skills": ["Python", "Data visualization", "Gemini"], "theme": "olympics", "link": "files/olympic-report.pdf"}, {"title": "World happiness, 2020\u20132025", "summary": "I asked how happiness changed across 165 countries. The average score moved from 5.54 to 5.65, and Finland ranked happiest in 2025.", "skills": ["Google Sheets", "Chart.js", "Gemini"], "theme": "happiness", "link": "files/world-happiness.html"}]};
+function add(parent, tag, text) { const e = document.createElement(tag); if (text) e.textContent = text; return parent.appendChild(e); }
+const P='#e6457f', L='#f9a8c9', D='#4a1f35';
+const bar=(x,y,h,f)=>`<rect x="${x}" y="${y}" width="12" height="${h}" rx="2" fill="${f}"/>`;
+const dot=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const line=(d,c=D,w=4)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+// file name -> sticker, in the order the projects appear
+const art={
+ 'sales-trend': bar(8,40,18,L)+bar(26,30,28,P)+bar(44,18,40,D)+line('M8 28L24 16L36 22L56 6M46 6H56V16'),
+ 'historical-sales': dot(32,32,26,L)+'<path d="M32 32V6A26 26 0 1 1 9 44Z" fill="'+P+'"/>'+dot(32,32,11,'#fff'),
+ 'triangle-report': [0,1,2,3].map(r=>[0,1,2,3].slice(r).map(c=>bar(6+r*14,6+c*14,12,[D,P,L,L][c-r])).join('')).join(''),
+ 'catalog-test': line('M22 6H42M26 6V24L10 52Q8 58 16 58H48Q56 58 54 52L38 24V6')+dot(25,46,6,P)+dot(40,49,4,L)+dot(34,36,3,P),
+ 'olympic': line('M18 4L30 28M46 4L34 28',P,8)+dot(32,42,18,L)+dot(32,42,11,P),
+ 'booking': '<rect x="8" y="12" width="48" height="44" rx="6" fill="'+L+'"/>'+line('M8 24H56M20 6V16M44 6V16')+line('M22 40L29 47L43 33',D,5),
+ 'nba': dot(32,32,26,P)+line('M6 32H58M32 6V58M14 13Q28 32 14 51M50 13Q36 32 50 51',D,3),
+ 'happiness': dot(32,32,26,L)+dot(23,26,4,D)+dot(41,26,4,D)+line('M20 38Q32 52 44 38')
+};
+const keys = Object.keys(art), main = 5;
+const key = p => keys.find(k => p.link.includes(k));
+[...DATA.projects].sort((a, b) => keys.indexOf(key(a)) - keys.indexOf(key(b))).forEach(p => {
+  const card = add(document.getElementById(keys.indexOf(key(p)) < main ? 'top' : 'more'), 'article');
+  const box = add(card, 'div'); box.className = 'art';
+  box.innerHTML = `<svg class="sticker" viewBox="0 0 64 64" aria-hidden="true">${art[key(p)]}</svg>`;
+  add(card, 'h3', p.title); add(card, 'p', p.summary); add(card, 'p', p.skills.join(', ')).className = 'label';
+  add(card, 'a', 'View project').href = p.link;
+});
+</script></body></html>
