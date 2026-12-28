@@ -77,6 +77,6 @@ const key = p => keys.find(k => p.link.includes(k));
   const box = add(card, 'div'); box.className = 'art';
   box.innerHTML = `<svg class="sticker" viewBox="0 0 64 64" aria-hidden="true">${art[key(p)]}</svg>`;
   add(card, 'h3', p.title); add(card, 'p', p.summary); add(card, 'p', p.skills.join(', ')).className = 'label';
-  add(card, 'a', 'View project').href = p.link;
+  add(card, 'a', 'View project').href = p.link.replace('files/', '');
 });
 </script></body></html>
